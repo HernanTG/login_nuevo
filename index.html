@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Ropa - Carrito de Compras</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">COMIDA BOLIVIANA</h1>
+            <div class="cart-toggle" id="cartToggle">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="section-title">EL RINCON DE LA GASTRONOMIA BOLIVIANA</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="fotitos/fot2.webp" alt="Blusa femenina elegante de moda con diseño moderno y detalles en botones">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">FRICASE</h3>
+                        <p class="product-price">20 Bs</p>
+                        <div class="color-options">
+                            <span>ADERESOS:</span>
+                            <button class="color-option" style="background-color: #FF6B6B;" data-color="Rojo"></button>
+                            <button class="color-option" style="background-color: #4ECDC4;" data-color="Turquesa"></button>
+                            <button class="color-option" style="background-color: #45B7D1;" data-color="Azul"></button>
+                        </div>
+                        <p class="product-description">EL FRICASE ES UN PLATO TRADICIONAL Y RECONFORTANTE DE BOLIVIA , ESPECIALMENTE DE LA PAZ , QUE CONSISTE EN UN GUISO DE CERDO CON CARNE Y CUERO EN UN CALDO ROJO Y PICANTE , ESPESO POR EL CHUÑO Y EL MOTE.</p>
+                        <button class="add-to-cart" data-id="1" data-name="Blusa Elegante" data-price="29.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="fotitos/fot10.webp" alt="Jeans clásicos para hombre con corte moderno y ajuste contemporáneo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">MAJADITO</h3>
+                        <p class="product-price">25 Bs</p>
+                        <div class="color-options">
+                            <span>ADERESOS:</span>
+                            <button class="color-option" style="background-color: #34495E;" data-color="Azul Oscuro"></button>
+                            <button class="color-option" style="background-color: #95A5A6;" data-color="Gris"></button>
+                            <button class="color-option" style="background-color: #F39C12;" data-color="Mostaza"></button>
+                        </div>
+                        <p class="product-description">EL MAJADITO ES UN PLATO TRADICIONAL DEL ORIENTE BOLIVIANO , ESPECIALMENTE DE SANTA CRUZ , CONSISTENTE EN ARROZ SALTEADO CON CARNE DE RES DESHIDRATADA (CHARQUE), O POLLO , ACOMPAÑADO DE PLATANO FRITO Y HUEVO ESTRELLADO.</p>
+                        <button class="add-to-cart" data-id="2" data-name="Jeans Clásicos" data-price="49.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="fotitos/fot11.jpg" alt="Vestido elegante para mujer con tejido fluido y patrón hermoso">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">PICANTE DE LENGUA</h3>
+                        <p class="product-price">35 Bs</p>
+                        <div class="color-options">
+                            <span>ACOMPAÑAMIENTO:</span>
+                            <button class="color-option" style="background-color: #9B59B6;" data-color="Púrpura"></button>
+                            <button class="color-option" style="background-color: #E74C3C;" data-color="Rojo"></button>
+                            <button class="color-option" style="background-color: #1ABC9C;" data-color="Verde Agua"></button>
+                        </div>
+                        <p class="product-description">EL PICANTE DE LENGUA ES UN CLASICO PLATO BOLIVIANO CARACTERIZADO  POR SUS SUAVES Y TIERNAS REBANADAS DE LENGUA COCIDA EN UNA SALSA RICA Y ESPECIADA A BASE DE AJI COLORADO , CEBOLLA , TOMATE Y ESPECIAS QUE SE SIRVE TRADICIONALMENTE CON CHUÑO , PAPA Y/O ARROZ.</p>
+                        <button class="add-to-cart" data-id="3" data-name="Vestido Floral" data-price="59.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="fotitos/fot6.jpg" alt="Chaqueta moderna para hombre con diseño elegante y aspecto premium">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">SAICE CHUQUISAQUEÑO</h3>
+                        <p class="product-price">40 Bs</p>
+                        <div class="color-options">
+                            <span>ADERESOS:</span>
+                            <button class="color-option" style="background-color: #2C3E50;" data-color="Negro"></button>
+                            <button class="color-option" style="background-color: #7F8C8D;" data-color="Gris Oscuro"></button>
+                            <button class="color-option" style="background-color: #16A085;" data-color="Verde Oscuro"></button>
+                        </div>
+                        <p class="product-description">CONSISTE EN UN GUISO DE CARNE PICADA O MOLIDA ,ARBEJAS,CEBOLLA Y PIMENTON , SAZONADO CON AJI ROJO , COMINO Y MANI MOLIDO , RESULTANDO EN UNA SALSA ESPESA Y SABROSA.</p>
+                        <button class="add-to-cart" data-id="4" data-name="Chaqueta Moderna" data-price="79.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="fotitos/fot9.jpg" alt="Camiseta casual para mujer con ajuste cómodo y diseño simple">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">PLATO PACEÑO </h3>
+                        <p class="product-price">45 Bs</p>
+                        <div class="color-options">
+                            <span>ADERESOS:</span>
+                            <button class="color-option" style="background-color: #FFFFFF; border: 1px solid #eee;" data-color="Blanco"></button>
+                            <button class="color-option" style="background-color: #000000;" data-color="Negro"></button>
+                            <button class="color-option" style="background-color: #E67E22;" data-color="Naranja"></button>
+                        </div>
+                        <p class="product-description">EL PLATO PACEÑO ES UN PLATO TRADICIONAL Y EMBLEMATICO DE LA PAZ, BOLIVIA, COMPUESTO POR PAPAS , HABAS Y CHOCLO HERVIDOS , ACOMPAÑADOS DE UNA LONJA DE QUESO FRITO Y EL INFALTABLE PICANTE LLAJUA.</p>
+                        <button class="add-to-cart" data-id="5" data-name="Camiseta Básica" data-price="19.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="fotitos/fot1.png" alt="Pantalones formales clásicos para hombre con corte elegante">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">SILPANCHO</h3>
+                        <p class="product-price">38 Bs</p>
+                        <div class="color-options">
+                            <span>ADERESOS:</span>
+                            <button class="color-option" style="background-color: #34495E;" data-color="Azul Marino"></button>
+                            <button class="color-option" style="background-color: #7D3C98;" data-color="Morado"></button>
+                            <button class="color-option" style="background-color: #1A5276;" data-color="Azul Oscuro"></button>
+                        </div>
+                        <p class="product-description">SE COMPONE DE ARROZ , PAPAPAS ,UNA LONJA CIRCULAR DE CARNE DE VACA APANADA Y FRITA QUE CUBRE LA MAYOR PARTE DEL PLATO Y HUEVO FRITO ACOMPAÑADA DE ENSALADA COMPUESTA DE CEBOLLA , TOMATE Y LOCOTO EN CUBOS PEQUEÑOS EN LA PARTE SUPERIOR EN MODO SALSA.</p>
+                        <button class="add-to-cart" data-id="6" data-name="Pantalones Formales" data-price="64.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart-message" id="emptyCartMessage">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
